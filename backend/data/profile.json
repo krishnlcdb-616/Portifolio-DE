@@ -1,0 +1,383 @@
+{
+  "name": "Krish K",
+  "initials": "KK",
+  "headline": "Senior Data Engineer",
+  "years": "8+",
+  "intro": "Senior Data Engineer with 8+ years of experience designing and developing scalable ETL/ELT pipelines and cloud-based data platforms using Python, SQL, PySpark, Spark, AWS, Azure, Databricks, and Snowflake. Strong expertise in batch and real-time data processing, Kafka, Airflow, ADF, AWS Glue, Delta Lake, and data Lakehouse architecture. Skilled in data modeling, performance optimization, data quality, governance, CI/CD, and handling structured and semi-structured data. Experienced in delivering reliable, secure, and high-performance data solutions supporting business analytics, reporting, AI/ML, and Generative AI applications.",
+  "location": "Philadelphia, USA",
+  "email": "krishnlcdb@gmail.com",
+  "phone": "(610)-616-1338",
+  "linkedin": "https://www.linkedin.com/in/nkk945",
+  "github": "",
+  "site_url": "",
+  "summary": [
+    "Senior Data Engineer with 8+ years of experience designing and developing scalable ETL/ELT pipelines and cloud-based data platforms using Python, SQL, PySpark, Spark, AWS, Azure, Databricks, and Snowflake. Strong expertise in batch and real-time data processing, Kafka, Airflow, ADF, AWS Glue, Delta Lake, and data Lakehouse architecture. Skilled in data modeling, performance optimization, data quality, governance, CI/CD, and handling structured and semi-structured data. Experienced in delivering reliable, secure, and high-performance data solutions supporting business analytics, reporting, AI/ML, and Generative AI applications."
+  ],
+  "skills": {
+    "Languages": "Python, SQL, Scala, R, Java, PySpark, JavaScript, Linux/Unix, PowerShell",
+    "Databases": "Snowflake, Amazon Redshift, PostgreSQL, MySQL, SQL Server, SAP HANA, Teradata, NoSQL, Hive, HBase",
+    "Big Data & Streaming": "Apache Spark, Spark SQL, Hadoop, HDFS, Kafka, Apache Beam, Sqoop, Impala, Elasticsearch, Apache NiFi.",
+    "Cloud": "AWS (S3, RDS, EC2, EMR, Lambda, IAM, Redshift), Azure (Databricks, Data Lake, Unity Catalog, Delta Live Tables), GCP (Google Cloud Storage, BigQuery), Snowflake",
+    "Data Engineering & ETL Tools": "Databricks, Apache Airflow, Apache NiFi, Delta Live Tables, Unity Catalog, Terraform",
+    "BI & Reporting": "Power BI, Tableau",
+    "DevOps & CI/CD": "Git, GitHub, Bitbucket, Maven, Docker, Kubernetes, Terraform",
+    "Development & Other Tools": "PyCharm, Visual Studio, Eclipse, PuTTY, Cloudera Manager, Linux/Unix, PowerShell."
+  },
+  "projects": [
+    {
+      "role": "Software Engineer",
+      "organization": "COMCAST",
+      "dates": "June 2026 –Present.",
+      "title": "QuapService — Python runtime migration",
+      "category": "API service migration and testing",
+      "purpose": "Currently migrating QuapService, a Python-based AWS Lambda service, from Python 3.7 to Python 3.13, including runtime configuration, dependency updates, and build-script changes.",
+      "tags": [
+        "Python 3.13",
+        "AWS Lambda",
+        "Pytest",
+        "Moto",
+        "Bruno",
+        "Concourse CI/CD"
+      ],
+      "architecture": [
+        [
+          "API testing",
+          "Bruno · Self-Service Portal"
+        ],
+        [
+          "Authorization",
+          "WebSec · CIMA · Azure tokens"
+        ],
+        [
+          "Service",
+          "QuapService · AWS Lambda"
+        ],
+        [
+          "Testing",
+          "Pytest · Moto"
+        ],
+        [
+          "Observability",
+          "AWS CloudWatch"
+        ]
+      ],
+      "controls": [
+        "Concourse CI/CD · Fly CLI",
+        "Git · GitHub",
+        "GitHub Copilot"
+      ],
+      "impact": "Maintaining existing application functionality while migrating the Python Lambda runtime and updating dependencies and build scripts.",
+      "responsibilities": [
+        "Currently migrating QuapService, a Python-based AWS Lambda service, from Python 3.7 to Python 3.13, including runtime configuration, dependency updates, and build-script changes.",
+        "Updated Python dependencies resolved compatibility issues, and modified build scripts to support Python 3.13 while maintaining existing application functionality.",
+        "Added and executed unit tests using Pytest and Moto to validate AWS Lambda handlers and migration-related changes.",
+        "Perform API testing using Bruno for QuapService and the Self-Service Portal, validating API requests, responses, and authentication and authorization using WebSec, CIMA, and Azure tokens.",
+        "Work with Concourse CI/CD and Fly CLI for pipeline configuration, build execution, monitoring, and troubleshooting.",
+        "Use Git and GitHub for version control, feature branch management, committing code changes, and pushing updates to remote repositories.",
+        "Review AWS Lambda handlers, token validation, role-based access checks, and API request processing, and use AWS CloudWatch logs for debugging and troubleshooting.",
+        "Fixed application issues related to logging, request payload handling, and hard-coded credentials.",
+        "Use GitHub Copilot for code analysis, understanding existing functionality, troubleshooting dependency issues, and reviewing migration-related changes.",
+        "Review the Self-Service Portal's functional and UI flows to understand user interactions, application behavior, and backend API integrations."
+      ],
+      "id": "comcast"
+    },
+    {
+      "role": "Senior Data Engineer",
+      "organization": "HCL",
+      "dates": "January 2026 – June 2026.",
+      "title": "Enterprise data pipelines & AI-powered analytics",
+      "category": "AWS and Databricks lakehouse",
+      "purpose": "Designed, developed, and maintained end-to-end ETL data pipelines using Python, PySpark, SQL, AWS Glue, Databricks, Snowflake, and Apache Spark to process large volumes of structured and semi-structured enterprise data.",
+      "tags": [
+        "AWS Glue",
+        "Databricks",
+        "Snowflake",
+        "Kafka",
+        "PySpark",
+        "Generative AI"
+      ],
+      "architecture": [
+        [
+          "Sources",
+          "Kafka · Enterprise data"
+        ],
+        [
+          "Ingestion",
+          "S3 · Glue · Streaming"
+        ],
+        [
+          "Transform",
+          "Databricks · PySpark"
+        ],
+        [
+          "Curate",
+          "Delta Lake · Snowflake"
+        ],
+        [
+          "Consume",
+          "Reporting · AI analytics"
+        ]
+      ],
+      "controls": [
+        "Airflow · Step Functions · Databricks Workflows",
+        "Unity Catalog · IAM",
+        "Data quality · CloudWatch"
+      ],
+      "impact": "Reliable curated datasets for business analytics, customer interaction analytics, reporting and AI-powered self-service analytics.",
+      "responsibilities": [
+        "Designed, developed, and maintained end-to-end ETL data pipelines using Python, PySpark, SQL, AWS Glue, Databricks, Snowflake, and Apache Spark to process large volumes of structured and semi-structured enterprise data.",
+        "Built scalable batch and real-time streaming pipelines using Apache Kafka, Spark Structured Streaming, AWS Glue, and Amazon S3 to support customer interaction analytics, event processing, and downstream reporting.",
+        "Developed reusable, metadata-driven data ingestion frameworks using Python and PySpark to automate schema validation, data transformation, incremental loading, and ingestion into Snowflake and Databricks.",
+        "Implemented Snowflake data ingestion and transformation workflows using Snowpipe, external stages, COPY INTO, Streams, Tasks, stored procedures, and SQL to support scalable ELT processing.",
+        "Developed and optimized Apache Spark and PySpark workloads in Databricks using partitioning, caching, broadcast joins, adaptive query execution, and data skew handling to improve pipeline performance and resource utilization.",
+        "Designed and maintained Delta Lake and Medallion Architecture pipelines to support reliable data ingestion, cleansing, transformation, and curated datasets for business analytics.",
+        "Worked with AWS services including S3, Glue, Lambda, Step Functions, IAM, CloudWatch, Kinesis, and Redshift to develop, orchestrate, secure, and monitor cloud-native data processing workflows.",
+        "Developed advanced SQL queries, CTEs, window functions, joins, stored procedures, and reusable transformations to support data integration, reporting, data reconciliation, and performance optimization.",
+        "Developed automated data quality frameworks using Python, PySpark, and SQL to perform schema checks, null validation, duplicate detection, referential integrity checks, and source-to-target reconciliation.",
+        "Created secure Snowflake views and implemented role-based access controls, data masking, and PII protection to support enterprise data security, privacy, and governance requirements.",
+        "Worked with Databricks Unity Catalog, metadata management, data lineage, and data access policies to maintain governance across enterprise data assets.",
+        "Developed and maintained workflow orchestration using Apache Airflow, AWS Step Functions, and Databricks Workflows, including scheduling, dependency management, retry handling, and failure notifications.",
+        "Built and maintained CI/CD workflows using Git, Bitbucket, Jenkins, GitHub Actions, and Terraform to automate code integration, testing, infrastructure provisioning, and deployment across environments.",
+        "Performed unit testing, integration testing, data validation, and end-to-end pipeline testing across Kafka, AWS Glue, Databricks, and Snowflake to ensure production readiness and data reliability.",
+        "Developed and supported AI-powered self-service analytics by integrating curated Snowflake and Databricks datasets with Generative AI and natural language querying capabilities for enterprise data discovery and business insights.",
+        "Worked with Amazon QuickSuite and AI-based metadata discovery capabilities to enable business users to search, explore, and understand enterprise datasets using conversational interfaces.",
+        "Leveraged Agentic AI workflows to streamline development activities, including pull request creation, code validation, dataset comparison, deployment checks, and CI/CD automation."
+      ],
+      "id": "hcl"
+    },
+    {
+      "role": "Data Engineer",
+      "organization": "BNSF",
+      "dates": "August 2023 - December 2025.",
+      "title": "Enterprise Lakehouse and analytics",
+      "category": "Azure streaming and Microsoft Fabric",
+      "purpose": "Designed and implemented scalable ETL architectures using Azure Databricks, Azure Data Factory (ADF), Microsoft Fabric, and ADLS Gen2 to integrate enterprise data sources for analytics and reporting.",
+      "tags": [
+        "Azure Databricks",
+        "ADF",
+        "Microsoft Fabric",
+        "ADLS Gen2",
+        "Kafka",
+        "Power BI"
+      ],
+      "architecture": [
+        [
+          "Sources",
+          "Enterprise data · Kafka"
+        ],
+        [
+          "Ingestion",
+          "ADF · Event Hubs"
+        ],
+        [
+          "Process",
+          "Databricks · PySpark"
+        ],
+        [
+          "Curate",
+          "Delta Lake · Fabric"
+        ],
+        [
+          "Consume",
+          "Power BI · Analytics"
+        ]
+      ],
+      "controls": [
+        "Unity Catalog · Azure RBAC",
+        "Azure Monitor · Log Analytics",
+        "Azure DevOps · Git"
+      ],
+      "impact": "Analytics-ready datasets, enterprise reporting and meaningful business KPIs.",
+      "responsibilities": [
+        "Designed and implemented scalable ETL architectures using Azure Databricks, Azure Data Factory (ADF), Microsoft Fabric, and ADLS Gen2 to integrate enterprise data sources for analytics and reporting.",
+        "Engineered real-time data streaming pipelines using Apache Kafka, Azure Event Hubs, and Spark Structured Streaming, handling event ingestion, checkpointing, and fault-tolerant processing.",
+        "Built metadata-driven ingestion frameworks using Python, PySpark, and SQL to standardize data extraction, schema validation, transformation, and loading across structured and semi-structured datasets.",
+        "Supported Azure-based data integrations using Azure Data Factory (ADF), Azure Data Lake Storage (ADLS Gen2), Azure Databricks, and Azure Event Hubs for scalable cloud data processing.",
+        "Modernized legacy Java-based Spark applications by migrating transformation logic to Python and PySpark, developing reusable components and performing regression testing to preserve existing business functionality.",
+        "Implemented Delta Lake Medallion Architecture with incremental processing, Delta MERGE operations, and schema evolution to deliver reliable, analytics-ready datasets.",
+        "Tuned Apache Spark workloads in Databricks by optimizing cluster configurations, autoscaling, partition strategies, broadcast joins, caching, and shuffle operations to improve performance and cloud resource utilization.",
+        "Developed Microsoft Fabric Lakehouse and Data Warehouse solutions, integrating Azure data sources and Databricks outputs to support centralized analytics and enterprise data management.",
+        "Designed dimensional data models, including star schemas, fact and dimension tables, to support historical analysis and optimized analytical queries.",
+        "Developed Power BI semantic models, DAX measures, and interactive dashboards using Fabric and Databricks datasets, translating stakeholder requirements into meaningful business KPIs.",
+        "Orchestrated production workflows using ADF pipelines, Databricks Workflows, and Fabric Data Pipelines, implementing scheduling, dependencies, parameterization, retries, and exception handling.",
+        "Established automated data quality and reconciliation checks using PySpark and SQL to identify duplicate records, null values, schema mismatches, and inconsistencies between source and target datasets.",
+        "Implemented enterprise data security and governance practices using Databricks Unity Catalog, Azure RBAC, and Fabric workspace permissions to manage access to sensitive information.",
+        "Monitored and troubleshot production workloads using Azure Monitor, Log Analytics, and Databricks job metrics, investigating pipeline failures, processing delays, and performance bottlenecks.",
+        "Supported CI/CD and release management using Azure DevOps, Git, and automated deployment pipelines to promote Databricks notebooks, ADF pipelines, Python modules, and Fabric artifacts across development, QA, and production environments.",
+        "Collaborated with solution architects, data analysts, and business stakeholders to translate functional requirements into scalable data products, reusable engineering components, and reporting solutions."
+      ],
+      "id": "bnsf"
+    },
+    {
+      "role": "Data Engineer",
+      "organization": "Accenture",
+      "dates": "June 2021 to August 2022",
+      "title": "Credit and fraud risk data pipelines",
+      "category": "Batch risk data processing",
+      "purpose": "Designed and developed scalable data processing pipelines and automation workflows for credit and fraud risk applications, supporting customer risk strategies with projected business benefits of approximately $20M.",
+      "tags": [
+        "Hadoop",
+        "Hive",
+        "Impala",
+        "Spark",
+        "SQL",
+        "Shell Scripting"
+      ],
+      "architecture": [
+        [
+          "Sources",
+          "Customer · Transaction · Risk data"
+        ],
+        [
+          "Storage",
+          "Hadoop · HDFS"
+        ],
+        [
+          "Transform",
+          "Hive · Spark · Impala"
+        ],
+        [
+          "Rules",
+          "Credit risk · Fraud detection"
+        ],
+        [
+          "Consume",
+          "Risk analytics · Reporting"
+        ]
+      ],
+      "controls": [
+        "GitHub · Jenkins",
+        "Shell scripting",
+        "Data quality · Reconciliation"
+      ],
+      "impact": "Supported customer risk strategies with projected business benefits of approximately $20M (projected, not realized).",
+      "responsibilities": [
+        "Designed and developed scalable data processing pipelines and automation workflows for credit and fraud risk applications, supporting customer risk strategies with projected business benefits of approximately $20M.",
+        "Engineered large-scale batch ETL pipelines using Hadoop, HDFS, Hive, Impala, Apache Spark, and Shell Scripting to process customers, transaction, credit, and risk-related datasets.",
+        "Developed complex HiveQL and SQL transformations to support backend business rule engines, credit risk evaluation, fraud detection, and downstream analytical applications.",
+        "Built PySpark and Spark SQL data transformation workflows in Azure Databricks to cleanse, aggregate, and prepare large datasets for enterprise reporting and risk analytics.",
+        "Optimized Hive and Impala query performance through partition pruning, predicate pushdown, efficient join strategies, and HDFS data organization to improve batch processing efficiency.",
+        "Developed reusable Unix/Linux Shell scripts to automate file validation, batch job scheduling, data movement, source-to-target reconciliation, and operational monitoring.",
+        "Implemented data quality and validation checks to identify missing records, duplicate transactions, schema mismatches, and discrepancies in daily batch processing outputs.",
+        "Supported CI/CD automation and release management using GitHub, Jenkins, and Shell Scripting for version control, build validation, code integration, and deployment across environments.",
+        "Contributed to legacy Hadoop modernization by refactoring existing ETL components, improving code reusability, and preparing Spark-based processing workloads for migration to cloud data platforms."
+      ],
+      "id": "accenture"
+    },
+    {
+      "role": "Data Engineer",
+      "organization": "Nokia",
+      "dates": "Oct 2018 to May 2021",
+      "title": "Device software-update and campaign analytics",
+      "category": "Device telemetry and ELT workflows",
+      "purpose": "Designed and developed scalable data processing pipelines and analytics workflows for device software-update monitoring, campaign performance analysis, and customer targeting applications, supporting targeted software-update campaigns across multiple device models.",
+      "tags": [
+        "Hadoop",
+        "Sqoop",
+        "Spark",
+        "Kafka",
+        "Snowflake",
+        "dbt"
+      ],
+      "architecture": [
+        [
+          "Sources",
+          "Oracle · Device telemetry"
+        ],
+        [
+          "Ingestion",
+          "Sqoop · HDFS · Kafka"
+        ],
+        [
+          "Transform",
+          "Hive · Spark · Python"
+        ],
+        [
+          "Warehouse",
+          "Snowflake · dbt"
+        ],
+        [
+          "Consume",
+          "Campaign analytics · Reporting"
+        ]
+      ],
+      "controls": [
+        "Incremental ingestion",
+        "Data validation",
+        "Performance optimization"
+      ],
+      "impact": "Approximately 20% reduction in processing time, as described in the résumé.",
+      "responsibilities": [
+        "Designed and developed scalable data processing pipelines and analytics workflows for device software-update monitoring, campaign performance analysis, and customer targeting applications, supporting targeted software-update campaigns across multiple device models.",
+        "Engineered large-scale batch data processing pipelines using Hadoop, HDFS, Hive, Apache Spark, and Python to process device telemetry logs, software-update events, installation-status records, and campaign-related datasets.",
+        "Developed automated Sqoop ingestion workflows to extract structured data from Oracle databases and load it into Hadoop HDFS and Hive for downstream transformations, reporting, and analytics.",
+        "Implemented scheduled and incremental ETL ingestion processes using Apache Sqoop, Hive, and HDFS to efficiently process device information, software versions, update timestamps, and campaign history data.",
+        "Built scalable batch and streaming ETL pipelines using Python, Apache Spark, Kafka, and Snowflake to ingest, transform, and process large volumes of structured and semi-structured data for enterprise analytics.",
+        "Designed and developed Snowflake data warehouse solutions to integrate device telemetry, customer information, and campaign datasets, supporting analytical reporting, operational insights, and business decision-making.",
+        "Developed reusable dbt transformation models using layered architectures, including staging, intermediate, and data marts, to standardize transformation logic, improve data consistency, and support downstream reporting.",
+        "Contributed to legacy ETL modernization by migrating existing SQL Server data processing workloads into Snowflake, converting traditional SQL transformations into scalable ELT pipelines.",
+        "Implemented data quality and validation checks across large structured and semi-structured datasets to identify duplicate device records, missing software-update events, inconsistent timestamps, and schema mismatches.",
+        "Optimized Hive and Apache Spark processing performance through partitioning, query tuning, efficient joins, and log analysis, contributing to an approximately 20% reduction in processing time."
+      ],
+      "id": "nokia"
+    },
+    {
+      "role": "Data Engineer",
+      "organization": "Capgemini",
+      "dates": "June 2017 to September 2018",
+      "title": "Enterprise ETL and SAP HANA reporting",
+      "category": "Azure ETL / SAP HANA reporting",
+      "purpose": "Designed and developed scalable ETL/ELT data pipelines using Azure Data Factory (ADF), and PySpark to ingest, transform, and process large volumes of structured and semi-structured datasets for enterprise analytics and reporting.",
+      "tags": [
+        "ADF",
+        "PySpark",
+        "Azure SQL Data Warehouse",
+        "SAP HANA",
+        "BAS",
+        "WebI"
+      ],
+      "architecture": [
+        [
+          "Sources",
+          "REST APIs · Databases · Files"
+        ],
+        [
+          "Ingestion",
+          "Azure Data Factory"
+        ],
+        [
+          "Transform",
+          "Spark · PySpark"
+        ],
+        [
+          "Model",
+          "Azure SQL DW / SAP HANA"
+        ],
+        [
+          "Consume",
+          "BI · WebI reports"
+        ]
+      ],
+      "controls": [
+        "Dimensional modeling",
+        "Calculation views · ABAP views",
+        "Performance tuning"
+      ],
+      "impact": "Approximately 20% reduction in processing time from Hive and Spark optimization, with data models supporting business intelligence and reporting.",
+      "responsibilities": [
+        "Designed and developed scalable ETL/ELT data pipelines using Azure Data Factory (ADF), and PySpark to ingest, transform, and process large volumes of structured and semi-structured datasets for enterprise analytics and reporting.",
+        "Engineered distributed batch data processing workflows using Apache Spark, PySpark, and Azure Data Storage, implementing optimized partitioning, schema evolution, and efficient file processing to support downstream analytical applications.",
+        "Designed and implemented dimensional and normalized data models in Azure SQL Data Warehouse, including star schemas, fact tables, and dimension tables, to improve data organization and support efficient business intelligence and reporting workloads.",
+        "Developed reusable data ingestion frameworks integrating REST APIs, relational databases, and flat-file sources, orchestrating data extraction, transformation, and loading through ADF pipelines and Spark jobs.",
+        "Optimized Hive and Apache Spark processing performance through partition pruning, efficient join strategies, predicate filtering, and file optimization techniques, contributing to an approximately 20% reduction in processing time.",
+        "Designed and developed cloud database models using SAP HANA and SAP Business Application Studio (BAS), creating reusable data structures and calculation views to support enterprise applications and analytical reporting.",
+        "Developed and maintained SAP HANA calculation views, ABAP views, and SQL-based transformations to integrate data from multiple business sources and provide structured datasets for downstream applications.",
+        "Designed, developed, and maintained SAP BusinessObjects Web Intelligence (WebI) reports using curated SAP HANA datasets, enabling business users to analyze operational data, monitor key performance indicators, and generate business reports."
+      ],
+      "id": "capgemini"
+    }
+  ],
+  "education": [
+    "Southern Arkansas University – Master’s in Computer and Information Sciences (Dec 2023)."
+  ]
+}
