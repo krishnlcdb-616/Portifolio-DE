@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Krish K — Full-stack portfolio
 
 The same corrected six-project portfolio, built as a real **React + Node.js (Vite) + Python FastAPI** application, with the unchanged four-page PDF résumé. All six employers, 70 responsibility bullets, eight skills categories, education and representative project diagrams are sourced from the latest supplied résumé. This version is a separate project: your previous static portfolio can stay running separately.
@@ -219,3 +220,7 @@ Open http://localhost:4173. This mode has no backend dependency. Run npm run bui
 - The website provides direct PDF links as fallback for browsers without PDF embedding.
 - This learning project is read-only: no login, payment, database, or write API. Public JSON is not secret. Use proper authentication if you later add write operations.
 - This project uses Node.js as a development/build runtime; Express is deliberately not added because FastAPI is already the API backend.
+=======
+# Protifolio-DE
+My Data Engineering portfolio 
+>>>>>>> origin/main
