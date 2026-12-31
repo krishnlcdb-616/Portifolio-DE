@@ -1,3 +1,20 @@
+<<<<<<< HEAD
+# Python virtual environments and cached bytecode are machine-specific.
+.venv/
+__pycache__/
+*.pyc
+# Installed packages and build output are reproducible, not source code.
+node_modules/
+frontend/dist/
+# Never commit machine-specific secrets or override configuration.
+.env
+.env.local
+*.local
+# Operating system and editor metadata.
+.DS_Store
+Thumbs.db
+.vscode/
+=======
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -221,3 +238,4 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+>>>>>>> origin/main
