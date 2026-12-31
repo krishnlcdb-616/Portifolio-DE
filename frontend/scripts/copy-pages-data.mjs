@@ -15,7 +15,7 @@ await copyFile(path.join(profilesource, "profile.json"), path.join(destination, 
 await copyFile(path.join(resumesource, "resume.pdf"), path.join(destination, "resume.pdf")); // Preserve PDF byte-for-byte.
 
 // If the user has configured the exact public URL, enrich the pre-rendered HTML's share metadata.
-const profile = JSON.parse(await readFile(path.join(source, "profile.json"), "utf8")); // Read the source site_url.
+const profile = JSON.parse(await readFile(path.join(profilesource, "profile.json"), "utf8")); // Read the source site_url.
 if (profile.site_url) {
   const parsed = new URL(profile.site_url); // Ensure the URL parses correctly.
   if (parsed.protocol !== "https:") throw new Error("site_url must use HTTPS"); // Public Pages uses HTTPS.

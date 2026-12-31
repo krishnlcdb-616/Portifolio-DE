@@ -22,6 +22,9 @@ COPY backend/requirements.txt ./backend/requirements.txt
 RUN pip install --no-cache-dir -r backend/requirements.txt
 # Copy FastAPI code and the original source profile/PDF.
 COPY backend/ ./backend/
+
+COPY docs/resume.pdf ./docs/resume.pdf
+COPY backend/data/profile.json ./backend/data/profile.json
 # Copy only compiled frontend artifacts from the first stage.
 COPY --from=frontend-build /src/frontend/dist ./frontend/dist
 # The API and built frontend are exposed together on port 8000.
