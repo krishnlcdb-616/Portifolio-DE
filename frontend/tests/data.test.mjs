@@ -5,7 +5,7 @@ import { readFile } from "node:fs/promises"; // Async file reads.
 import { fileURLToPath } from "node:url"; // Resolves paths relative to this module.
 
 const profilePath = fileURLToPath(new URL("../../backend/data/profile.json", import.meta.url)); // Same backend source.
-const pdfPath = fileURLToPath(new URL("../../backend/data/resume.pdf", import.meta.url)); // Original PDF source.
+const pdfPath = fileURLToPath(new URL("../../docs/resume.pdf", import.meta.url)); // Original PDF source.
 
 test("corrected portfolio data contains six employers and all 70 bullets", async () => {
   const profile = JSON.parse(await readFile(profilePath, "utf8")); // Decode the source.
