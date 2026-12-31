@@ -5,13 +5,14 @@ import path from "node:path"; // Platform-independent path manipulation.
 
 const here = path.dirname(fileURLToPath(import.meta.url)); // Resolve scripts folder, even from another terminal.
 const frontend = path.resolve(here, ".."); // Parent frontend directory.
-const source = path.resolve(frontend, "../backend/data"); // Single source for profile JSON and original PDF.
+const profilesource = path.resolve(frontend, "../backend/data"); // Single source for profile JSON and original PDF.
+const resumesource = path.resolve(frontend, "../docs");// Single source for resume  and original PDF.
 const dist = path.join(frontend, "dist"); // Vite's already-built output directory.
 const destination = path.join(dist, "data"); // Static profile and PDF will be served from this subfolder.
 
 await mkdir(destination, { recursive: true }); // Create data folder if it does not exist.
-await copyFile(path.join(source, "profile.json"), path.join(destination, "profile.json")); // Preserve every JSON field.
-await copyFile(path.join(source, "resume.pdf"), path.join(destination, "resume.pdf")); // Preserve PDF byte-for-byte.
+await copyFile(path.join(profilesource, "profile.json"), path.join(destination, "profile.json")); // Preserve every JSON field.
+await copyFile(path.join(resumesource, "resume.pdf"), path.join(destination, "resume.pdf")); // Preserve PDF byte-for-byte.
 
 // If the user has configured the exact public URL, enrich the pre-rendered HTML's share metadata.
 const profile = JSON.parse(await readFile(path.join(source, "profile.json"), "utf8")); // Read the source site_url.

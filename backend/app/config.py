@@ -7,8 +7,9 @@ from pathlib import Path  # Resolves paths independently of the terminal's curre
 BACKEND_DIR = Path(__file__).resolve().parents[1]
 # Both résumé files live together, so this is the single editable data location.
 DATA_DIR = BACKEND_DIR / "data"
+DOCS_DIR = BACKEND_DIR.parent / "docs"
 PROFILE_PATH = DATA_DIR / "profile.json"  # Source for the typed JSON API.
-RESUME_PATH = DATA_DIR / "resume.pdf"  # Original PDF, not a regenerated document.
+RESUME_PATH = DOCS_DIR / "resume.pdf"  # Original PDF, not a regenerated document.
 # The production React build is next to backend in the project root.
 FRONTEND_DIST = BACKEND_DIR.parent / "frontend" / "dist"
 # Optional explicit origin(s) for a separately hosted frontend; no wildcard.
