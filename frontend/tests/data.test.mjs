@@ -9,7 +9,7 @@ const pdfPath = fileURLToPath(new URL("../../docs/resume.pdf", import.meta.url))
 
 test("corrected portfolio data contains six employers and all 70 bullets", async () => {
   const profile = JSON.parse(await readFile(profilePath, "utf8")); // Decode the source.
-  assert.equal(profile.name, "Krish K"); // Correct display name.
+  assert.equal(profile.name, "Krishna K"); // Correct display name.
   assert.deepEqual(profile.projects.map((item) => item.id), ["comcast", "hcl", "bnsf", "accenture", "nokia", "capgemini"]);
   assert.equal(profile.projects.reduce((count, p) => count + p.responsibilities.length, 0), 70); // No lost bullets.
   assert.equal(Object.keys(profile.skills).length, 8); // Matching résumé skill categories.
