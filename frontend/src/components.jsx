@@ -85,7 +85,7 @@ export function Hero({ profile }) {
     <section className="hero shell" id="top">
       <div className="hero-copy">
         <p className="eyebrow">{profile.headline}</p>
-        <h1>{profile.name}.<br /><em>Cloud data engineering.</em></h1>
+        <h1>{profile.name}.<br /><em> Data Engineer.</em></h1>
         <p className="intro">{profile.intro}</p>
         <p className="location">{profile.location}</p>
         {/* Primary calls to action navigate directly to the user's work and original résumé. */}
