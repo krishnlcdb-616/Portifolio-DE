@@ -34,7 +34,23 @@ button { cursor: pointer; }
 .hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 55px; align-items: center; padding: 68px 0 48px; }
 .hero-copy { min-width: 0; }
 .eyebrow { color: var(--teal); text-transform: uppercase; letter-spacing: .1em; font-size: 12px; font-weight: 700; margin: 0 0 16px; }
-.hero h1 { font-size: clamp(43px, 6vw, 75px); letter-spacing: -.06em; line-height: 1.04; margin: 0 0 22px; }
+.hero h1 {
+    font-size: clamp(43px, 6vw, 75px);
+    letter-spacing: -.06em;
+    line-height: 1.04;
+    margin: 0 0 8px;
+}
+.hero-role {
+    color: var(--teal);
+    font-size: clamp(20px, 3vw, 30px);
+    font-weight: 600;
+    margin: 0 0 22px;
+}
+.hero-role em {
+    font-style: normal;
+    font-size: .68em;
+    letter-spacing: -.035em;
+}
 .hero h1 em { display: inline-block; color: var(--teal); font-style: normal; font-size: .68em; letter-spacing: -.035em; }
 .intro { color: var(--muted); font-size: 16px; margin: 0 0 16px; }
 .location { font-size: 14px; color: var(--muted); margin: 0 0 18px; }
