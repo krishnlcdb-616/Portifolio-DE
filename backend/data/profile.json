@@ -1,15 +1,15 @@
 {
   "name": "Krishna K",
-  "initials": "KK",
-  "headline": "Senior Data Engineer",
+  "initials": "N",
+  "headline": "Data Engineer",
   "years": "8+",
-  "intro": "Senior Data Engineer with 8+ years of experience designing and developing scalable ETL/ELT pipelines and cloud-based data platforms using Python, SQL, PySpark, Spark, AWS, Azure, Databricks, and Snowflake. Strong expertise in batch and real-time data processing, Kafka, Airflow, ADF, AWS Glue, Delta Lake, and data Lakehouse architecture. Skilled in data modeling, performance optimization, data quality, governance, CI/CD, and handling structured and semi-structured data. Experienced in delivering reliable, secure, and high-performance data solutions supporting business analytics, reporting, AI/ML, and Generative AI applications.",
+  "intro": "Data Engineer with 8+ years of experience designing and developing scalable ETL/ELT pipelines and cloud-based data platforms using Python, SQL, PySpark, Spark, AWS, Azure, Databricks, and Snowflake. Strong expertise in batch and real-time data processing, Kafka, Airflow, ADF, AWS Glue, Delta Lake, and data Lakehouse architecture. Skilled in data modeling, performance optimization, data quality, governance, CI/CD, and handling structured and semi-structured data. Experienced in delivering reliable, secure, and high-performance data solutions supporting business analytics, reporting, AI/ML, and Generative AI applications.",
   "location": "Philadelphia, USA",
   "email": "krishnlcdb@gmail.com",
   "phone": "(610)-616-1338",
   "linkedin": "https://www.linkedin.com/in/nkk945",
-  "github": "",
-  "site_url": "",
+  "github": "https://github.com/krishnlcdb-616",
+  "site_url": "https://krishnlcdb-616.github.io/Portfolio-DE/",
   "summary": [
     "Senior Data Engineer with 8+ years of experience designing and developing scalable ETL/ELT pipelines and cloud-based data platforms using Python, SQL, PySpark, Spark, AWS, Azure, Databricks, and Snowflake. Strong expertise in batch and real-time data processing, Kafka, Airflow, ADF, AWS Glue, Delta Lake, and data Lakehouse architecture. Skilled in data modeling, performance optimization, data quality, governance, CI/CD, and handling structured and semi-structured data. Experienced in delivering reliable, secure, and high-performance data solutions supporting business analytics, reporting, AI/ML, and Generative AI applications."
   ],
